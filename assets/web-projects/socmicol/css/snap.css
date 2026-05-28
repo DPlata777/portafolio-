@@ -1,0 +1,155 @@
+.snap-section {
+    will-change: transform;
+}
+
+@media (max-width: 900px) {
+    body {
+        overflow-y: auto !important;
+        height: auto !important;
+    }
+
+    .snap-section {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        overflow-y: visible !important;
+        transform: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+}
+
+.header {
+    z-index: 9999 !important;
+    position: fixed !important;
+    background: rgba(11, 60, 93, 0.97) !important;
+    backdrop-filter: blur(12px) !important;
+}
+
+.cta-band-inner {
+    background: linear-gradient(135deg, var(--azul-claro, #1e88e5) 0%, var(--azul-oscuro, #0b3c5d) 100%);
+    padding: 40px 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-band-inner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 50px 50px;
+    pointer-events: none;
+}
+
+.cta-band-inner .cta-band-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.cta-band-inner h2 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.cta-band-inner p {
+    font-size: 0.97rem;
+    color: rgba(255,255,255,0.82);
+    margin-bottom: 22px;
+}
+
+@media (max-width: 900px) {
+    .cta-band-inner {
+        padding: 30px 25px;
+    }
+}
+
+.snap-section::-webkit-scrollbar {
+    width: 4px;
+}
+
+.snap-section::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.snap-section::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.2);
+    border-radius: 4px;
+}
+
+.snap-section::-webkit-scrollbar-thumb:hover {
+    background: rgba(255,255,255,0.4);
+}
+
+.snap-nav {
+    position: fixed;
+    right: 28px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 9998;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.snap-dot {
+    position: relative;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: transparent;
+    border: 2px solid rgba(255,255,255,0.5);
+    cursor: pointer;
+    padding: 0;
+    transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.snap-dot.active {
+    background: #1e88e5;
+    border-color: #1e88e5;
+    transform: scale(1.4);
+    box-shadow: 0 0 0 3px rgba(30,136,229,0.35);
+}
+
+.snap-dot:hover {
+    background: rgba(255,255,255,0.4);
+    border-color: white;
+}
+
+.dot-label {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(11,60,93,0.92);
+    color: white;
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+.snap-dot:hover .dot-label {
+    opacity: 1;
+}
+
+@media (max-width: 900px) {
+    .snap-nav {
+        display: none;
+    }
+}

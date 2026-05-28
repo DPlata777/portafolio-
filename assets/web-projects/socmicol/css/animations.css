@@ -1,0 +1,14 @@
+.animate {
+    opacity: 1;
+    transform: none;
+}
+
+.animate.show {
+    opacity: 1;
+    transform: none;
+}
+
+@keyframes scrollPulse {
+    0%, 100% { opacity: 0.4; transform: scaleY(0.8); }
+    50% { opacity: 1; transform: scaleY(1); }
+}

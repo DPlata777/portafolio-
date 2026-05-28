@@ -1,0 +1,188 @@
+.arcade-body {
+  overflow: hidden;
+}
+
+.arcade-main {
+  padding-top: 70px;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 20% 30%, var(--color-accent-soft), transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(255, 0, 100, 0.05), transparent 50%);
+}
+
+.arcade-stage {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0 1rem;
+}
+
+/* HUD superior con score / vidas / nivel / récord */
+.arcade-hud {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+}
+
+.hud-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.hud-label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+}
+
+.hud-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  letter-spacing: 0.05em;
+}
+
+/* Canvas del juego */
+.arcade-canvas-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 21 / 23;
+  max-height: calc(100vh - 230px);
+  margin: 0 auto;
+  background-color: #000;
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 0 40px var(--color-accent-soft);
+}
+
+#game-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Overlay de inicio / game over / win */
+.arcade-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(6px);
+  z-index: 10;
+  transition: opacity 0.3s ease;
+}
+
+.arcade-overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.overlay-content {
+  text-align: center;
+  color: white;
+  padding: 2rem;
+  max-width: 90%;
+}
+
+.overlay-content h2 {
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.overlay-content p {
+  color: #ddd;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+/* Controles táctiles para móvil (D-pad) */
+.arcade-touch {
+  display: none;
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 180px;
+  height: 180px;
+  z-index: 5;
+  opacity: 0.7;
+}
+
+.arcade-touch button {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  background-color: rgba(0, 102, 255, 0.4);
+  color: white;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  border: 2px solid var(--color-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.arcade-touch button:active {
+  background-color: var(--color-accent);
+  transform: scale(0.95);
+}
+
+.arcade-touch button[data-dir="up"]    { top: 0; left: 62px; }
+.arcade-touch button[data-dir="down"]  { bottom: 0; left: 62px; }
+.arcade-touch button[data-dir="left"]  { top: 62px; left: 0; }
+.arcade-touch button[data-dir="right"] { top: 62px; right: 0; }
+
+/* Tip inferior */
+.arcade-tip {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+}
+
+/* Mobile: D-pad visible, layout más compacto */
+@media (max-width: 768px) {
+  .arcade-main {
+    padding-top: 80px;
+    align-items: flex-start;
+  }
+
+  .arcade-hud {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .arcade-canvas-wrap {
+    max-height: calc(100vh - 340px);
+  }
+
+  .arcade-touch {
+    display: block;
+  }
+
+  .overlay-content h2 {
+    font-size: 1.8rem;
+  }
+}

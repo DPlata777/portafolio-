@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios · Deavid Plata</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/services.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Deavid<span>.</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="skills.html" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="projects.html" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="timeline.html" data-i18n="nav.timeline">Trayectoria</a></li>
+        <li><a href="arcade.html" data-i18n="nav.arcade">Arcade</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-btn">EN</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Cambiar tema"></button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="container">
+      <div data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h1 class="section-title" data-i18n="services.title">Servicios</h1>
+        <p class="section-subtitle" data-i18n="services.subtitle">Lo que ofrezco como freelancer. Planes adaptables a tu necesidad.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-icon"><i data-lucide="film"></i></div>
+          <h3 data-i18n="services.video.title">Edición de Video</h3>
+          <div class="service-price">
+            <span data-i18n="services.video.price">Desde $150.000</span><br>
+            <span data-i18n="services.video.unit">COP / pieza</span>
+          </div>
+          <ul class="service-features">
+            <li data-i18n="services.video.f1">Cortes profesionales y ritmo</li>
+            <li data-i18n="services.video.f2">Color grading personalizado</li>
+            <li data-i18n="services.video.f3">Motion graphics y subtítulos</li>
+            <li data-i18n="services.video.f4">Formato adaptado a cada red</li>
+            <li data-i18n="services.video.f5">Revisiones incluidas</li>
+          </ul>
+          <a href="contact.html" class="btn btn-outline" data-i18n="home.cta.contact">Contáctame</a>
+        </article>
+
+        <article class="service-card featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon"><i data-lucide="code-2"></i></div>
+          <h3 data-i18n="services.web.title">Desarrollo Web</h3>
+          <div class="service-price">
+            <span data-i18n="services.web.price">Desde $400.000</span><br>
+            <span data-i18n="services.web.unit">COP / proyecto</span>
+          </div>
+          <ul class="service-features">
+            <li data-i18n="services.web.f1">Landing page responsive</li>
+            <li data-i18n="services.web.f2">Modo claro/oscuro y multiidioma</li>
+            <li data-i18n="services.web.f3">Animaciones y micro-interacciones</li>
+            <li data-i18n="services.web.f4">Formulario de contacto funcional</li>
+            <li data-i18n="services.web.f5">Optimización SEO básica</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary" data-i18n="home.cta.contact">Contáctame</a>
+        </article>
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon"><i data-lucide="box"></i></div>
+          <h3 data-i18n="services.3d.title">Animación 3D</h3>
+          <div class="service-price">
+            <span data-i18n="services.3d.price">Desde $250.000</span><br>
+            <span data-i18n="services.3d.unit">COP / pieza</span>
+          </div>
+          <ul class="service-features">
+            <li data-i18n="services.3d.f1">Modelado 3D básico-intermedio</li>
+            <li data-i18n="services.3d.f2">Animaciones cortas</li>
+            <li data-i18n="services.3d.f3">Iluminación y render</li>
+            <li data-i18n="services.3d.f4">Integración con video editado</li>
+            <li data-i18n="services.3d.f5">Aprendiendo y creciendo</li>
+          </ul>
+          <a href="contact.html" class="btn btn-outline" data-i18n="home.cta.contact">Contáctame</a>
+        </article>
+      </div>
+
+      <div class="audience-section" data-aos="fade-up">
+        <h2 class="section-title" data-i18n="services.audience.title">¿Para quién?</h2>
+        <p class="section-subtitle" data-i18n="services.audience.subtitle">Trabajo con personas y proyectos que se sientan identificados con esto</p>
+
+        <div class="audience-grid">
+          <div class="audience-item">
+            <div class="audience-item-icon"><i data-lucide="video"></i></div>
+            <h3 data-i18n="services.audience.creators">Creadores de contenido</h3>
+            <p data-i18n="services.audience.creators.desc">Que necesitan edición constante y de calidad</p>
+          </div>
+          <div class="audience-item">
+            <div class="audience-item-icon"><i data-lucide="rocket"></i></div>
+            <h3 data-i18n="services.audience.startups">Emprendimientos</h3>
+            <p data-i18n="services.audience.startups.desc">Que buscan presencia web profesional</p>
+          </div>
+          <div class="audience-item">
+            <div class="audience-item-icon"><i data-lucide="graduation-cap"></i></div>
+            <h3 data-i18n="services.audience.students">Estudiantes</h3>
+            <p data-i18n="services.audience.students.desc">Que necesitan apoyo en proyectos audiovisuales</p>
+          </div>
+          <div class="audience-item">
+            <div class="audience-item-icon"><i data-lucide="tag"></i></div>
+            <h3 data-i18n="services.audience.brands">Marcas pequeñas</h3>
+            <p data-i18n="services.audience.brands.desc">Que buscan contenido digital atractivo</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">Deavid<span>.</span></div>
+        <div class="footer-weather" id="weather-widget" data-i18n="footer.weather.loading">Cargando clima...</div>
+        <div class="footer-tagline" data-i18n="footer.tagline">Construido con HTML, CSS y JavaScript</div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="current-year"></span> Deavid Plata · <span data-i18n="footer.rights">Todos los derechos reservados</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

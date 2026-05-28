@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre mí · Deavid Plata</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Deavid<span>.</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="skills.html" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="projects.html" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="timeline.html" data-i18n="nav.timeline">Trayectoria</a></li>
+        <li><a href="arcade.html" data-i18n="nav.arcade">Arcade</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-btn">EN</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Cambiar tema"></button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="container">
+      <div data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h1 class="section-title" data-i18n="about.title">Sobre mí</h1>
+        <p class="section-subtitle" data-i18n="about.subtitle">Un poco de quién soy fuera y dentro del código</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo" data-aos="fade-right">
+          <span class="about-photo-placeholder">D</span>
+        </div>
+
+        <div class="about-content" data-aos="fade-left">
+          <h3 data-i18n="about.bio.title">Quién soy</h3>
+          <p data-i18n="about.bio.p1">
+            Soy Deavid Andersson Plata Malagón, estudiante de Comunicación en Entretenimiento Digital en la Universidad de Medellín.
+          </p>
+          <p data-i18n="about.bio.p2">
+            Mi camino empezó con la edición de video hace unos 5 años.
+          </p>
+
+          <h3 data-i18n="about.passions.title">Lo que me mueve</h3>
+          <p data-i18n="about.passions.p1">
+            Cuando no estoy frente a una pantalla, probablemente esté jugando videojuegos, viendo anime o caminando.
+          </p>
+          <p data-i18n="about.passions.p2">
+            Si pudiera elegir un plan ideal, sería viajar por el mundo.
+          </p>
+
+          <h3 data-i18n="about.interests.title">Intereses</h3>
+          <div class="interest-tags">
+            <span class="interest-tag"><i data-lucide="footprints"></i> Caminar</span>
+            <span class="interest-tag"><i data-lucide="music"></i> Música</span>
+            <span class="interest-tag"><i data-lucide="plane"></i> Viajar</span>
+            <span class="interest-tag"><i data-lucide="film"></i> Cine</span>
+            <span class="interest-tag"><i data-lucide="cpu"></i> Tecnología</span>
+            <span class="interest-tag"><i data-lucide="camera"></i> Fotografía</span>
+            <span class="interest-tag"><i data-lucide="sparkles"></i> IA</span>
+            <span class="interest-tag"><i data-lucide="book-open"></i> Lectura</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">Deavid<span>.</span></div>
+        <div class="footer-weather" id="weather-widget" data-i18n="footer.weather.loading">Cargando clima...</div>
+        <div class="footer-tagline" data-i18n="footer.tagline">Construido con HTML, CSS y JavaScript</div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="current-year"></span> Deavid Plata · <span data-i18n="footer.rights">Todos los derechos reservados</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

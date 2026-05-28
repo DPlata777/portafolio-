@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trayectoria · Deavid Plata</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/timeline.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Deavid<span>.</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="skills.html" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="projects.html" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="timeline.html" data-i18n="nav.timeline">Trayectoria</a></li>
+        <li><a href="arcade.html" data-i18n="nav.arcade">Arcade</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-btn">EN</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Cambiar tema"></button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="container">
+      <div data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h1 class="section-title" data-i18n="timeline.title">Trayectoria</h1>
+        <p class="section-subtitle" data-i18n="timeline.subtitle">Línea de tiempo de mi formación y experiencia</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div class="timeline-date" data-i18n="timeline.2020.date">2020</div>
+            <h3 data-i18n="timeline.2020.title">Primeros pasos en edición</h3>
+            <p class="timeline-place" data-i18n="timeline.2020.place">Aprendizaje autodidacta</p>
+            <p class="timeline-desc" data-i18n="timeline.2020.desc">Comencé a editar video por hobby.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div class="timeline-date" data-i18n="timeline.2021.date">2021</div>
+            <h3 data-i18n="timeline.2021.title">Exploración del desarrollo web</h3>
+            <p class="timeline-place" data-i18n="timeline.2021.place">Cursos en línea</p>
+            <p class="timeline-desc" data-i18n="timeline.2021.desc">Empecé a estudiar HTML, CSS y JavaScript.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-right">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div class="timeline-date" data-i18n="timeline.2022.date">2022</div>
+            <h3 data-i18n="timeline.2022.title">Primeros trabajos freelance</h3>
+            <p class="timeline-place" data-i18n="timeline.2022.place">Clientes independientes</p>
+            <p class="timeline-desc" data-i18n="timeline.2022.desc">Comencé a tomar proyectos pequeños.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div class="timeline-date" data-i18n="timeline.2023.date">2023</div>
+            <h3 data-i18n="timeline.2023.title">Ingreso a la universidad</h3>
+            <p class="timeline-place" data-i18n="timeline.2023.place">Universidad de Medellín</p>
+            <p class="timeline-desc" data-i18n="timeline.2023.desc">Inicio formal de la carrera.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-right">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div class="timeline-date" data-i18n="timeline.2024.date">2024</div>
+            <h3 data-i18n="timeline.2024.title">Inmersión en 3D</h3>
+            <p class="timeline-place" data-i18n="timeline.2024.place">Blender + Unity</p>
+            <p class="timeline-desc" data-i18n="timeline.2024.desc">Comienzo a estudiar modelado 3D.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div class="timeline-date" data-i18n="timeline.2025.date">2025</div>
+            <h3 data-i18n="timeline.2025.title">Portafolio profesional</h3>
+            <p class="timeline-place" data-i18n="timeline.2025.place">Proyecto actual</p>
+            <p class="timeline-desc" data-i18n="timeline.2025.desc">Consolido mi marca personal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">Deavid<span>.</span></div>
+        <div class="footer-weather" id="weather-widget" data-i18n="footer.weather.loading">Cargando clima...</div>
+        <div class="footer-tagline" data-i18n="footer.tagline">Construido con HTML, CSS y JavaScript</div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="current-year"></span> Deavid Plata · <span data-i18n="footer.rights">Todos los derechos reservados</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

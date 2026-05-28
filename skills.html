@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habilidades · Deavid Plata</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/skills.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Deavid<span>.</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="skills.html" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="projects.html" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="timeline.html" data-i18n="nav.timeline">Trayectoria</a></li>
+        <li><a href="arcade.html" data-i18n="nav.arcade">Arcade</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-btn">EN</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Cambiar tema"></button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="container">
+      <div data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h1 class="section-title" data-i18n="skills.title">Habilidades</h1>
+        <p class="section-subtitle" data-i18n="skills.subtitle">Áreas en las que trabajo y herramientas que manejo</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="skill-icon"><i data-lucide="film"></i></div>
+          <h3 data-i18n="skills.video.title">Edición de video</h3>
+          <div class="skill-years" data-i18n="skills.video.years">5 años de experiencia</div>
+          <p data-i18n="skills.video.desc">Mi especialidad. Trabajo edición independiente, color y narrativa.</p>
+          <div class="skill-tools">
+            <span class="tool-chip">DaVinci Resolve</span>
+            <span class="tool-chip">After Effects</span>
+            <span class="tool-chip">Premiere</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-icon"><i data-lucide="code-2"></i></div>
+          <h3 data-i18n="skills.web.title">Desarrollo web</h3>
+          <div class="skill-years" data-i18n="skills.web.years">4 años de experiencia</div>
+          <p data-i18n="skills.web.desc">Construyo y administro sitios web con foco en frontend.</p>
+          <div class="skill-tools">
+            <span class="tool-chip">HTML</span>
+            <span class="tool-chip">CSS</span>
+            <span class="tool-chip">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-icon"><i data-lucide="box"></i></div>
+          <h3 data-i18n="skills.3d.title">Animación y 3D</h3>
+          <div class="skill-years" data-i18n="skills.3d.years">1 año de experiencia</div>
+          <p data-i18n="skills.3d.desc">Explorando modelado y animación 3D con Blender y Unity.</p>
+          <div class="skill-tools">
+            <span class="tool-chip">Blender</span>
+            <span class="tool-chip">Unity</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-icon"><i data-lucide="palette"></i></div>
+          <h3 data-i18n="skills.design.title">Diseño</h3>
+          <div class="skill-years" data-i18n="skills.design.years">Nivel básico</div>
+          <p data-i18n="skills.design.desc">No es mi fuerte, pero manejo lo necesario para piezas gráficas.</p>
+          <div class="skill-tools">
+            <span class="tool-chip">Photoshop</span>
+            <span class="tool-chip">Illustrator</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="skill-icon"><i data-lucide="sparkles"></i></div>
+          <h3 data-i18n="skills.ai.title">Manejo de IA</h3>
+          <div class="skill-years" data-i18n="skills.ai.years">Uso constante</div>
+          <p data-i18n="skills.ai.desc">Sé sacarle provecho a herramientas de IA como apoyo en flujos creativos.</p>
+          <div class="skill-tools">
+            <span class="tool-chip">ChatGPT</span>
+            <span class="tool-chip">Claude</span>
+            <span class="tool-chip">Midjourney</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="skill-icon"><i data-lucide="terminal"></i></div>
+          <h3>Programación</h3>
+          <div class="skill-years">Nivel intermedio</div>
+          <p>Conocimientos en varios lenguajes para automatización y desarrollo.</p>
+          <div class="skill-tools">
+            <span class="tool-chip">Python</span>
+            <span class="tool-chip">C#</span>
+            <span class="tool-chip">Java</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="tech-stack" data-aos="fade-up">
+        <h2 class="section-title" data-i18n="skills.tech.title">Stack técnico</h2>
+        <p class="section-subtitle" data-i18n="skills.tech.subtitle">Software y lenguajes con los que trabajo</p>
+
+        <div class="tech-grid">
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="film"></i></span><div class="tech-item-name">DaVinci</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="box"></i></span><div class="tech-item-name">Blender</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="gamepad-2"></i></span><div class="tech-item-name">Unity</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="image"></i></span><div class="tech-item-name">Photoshop</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="pen-tool"></i></span><div class="tech-item-name">Illustrator</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="file-code"></i></span><div class="tech-item-name">HTML</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="palette"></i></span><div class="tech-item-name">CSS</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="zap"></i></span><div class="tech-item-name">JavaScript</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="braces"></i></span><div class="tech-item-name">Python</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="hash"></i></span><div class="tech-item-name">C#</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="coffee"></i></span><div class="tech-item-name">Java</div></div>
+          <div class="tech-item"><span class="tech-item-icon"><i data-lucide="sparkles"></i></span><div class="tech-item-name">IA</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">Deavid<span>.</span></div>
+        <div class="footer-weather" id="weather-widget" data-i18n="footer.weather.loading">Cargando clima...</div>
+        <div class="footer-tagline" data-i18n="footer.tagline">Construido con HTML, CSS y JavaScript</div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="current-year"></span> Deavid Plata · <span data-i18n="footer.rights">Todos los derechos reservados</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

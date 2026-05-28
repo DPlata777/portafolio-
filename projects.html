@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyectos · Deavid Plata</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Deavid<span>.</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="skills.html" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="projects.html" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="timeline.html" data-i18n="nav.timeline">Trayectoria</a></li>
+        <li><a href="arcade.html" data-i18n="nav.arcade">Arcade</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-btn">EN</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Cambiar tema"></button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="container">
+      <div data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h1 class="section-title" data-i18n="projects.title">Proyectos</h1>
+        <p class="section-subtitle" data-i18n="projects.subtitle">Una selección de trabajos. Haz click para verlos en detalle.</p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="projects-filter" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all" data-i18n="projects.filter.all">Todos</button>
+        <button class="filter-btn" data-filter="video" data-i18n="projects.filter.video">Video</button>
+        <button class="filter-btn" data-filter="web" data-i18n="projects.filter.web">Web</button>
+        <button class="filter-btn" data-filter="3d" data-i18n="projects.filter.3d">3D</button>
+      </div>
+
+      <!-- Grid de proyectos -->
+      <div class="projects-grid" id="projects-grid">
+        <!-- Las cards se generan dinámicamente desde projects.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal interactivo -->
+  <div class="project-modal" id="project-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="Cerrar">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">Deavid<span>.</span></div>
+        <div class="footer-weather" id="weather-widget" data-i18n="footer.weather.loading">Cargando clima...</div>
+        <div class="footer-tagline" data-i18n="footer.tagline">Construido con HTML, CSS y JavaScript</div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="current-year"></span> Deavid Plata · <span data-i18n="footer.rights">Todos los derechos reservados</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/fflate.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/FBXLoader.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/viewer-3d.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

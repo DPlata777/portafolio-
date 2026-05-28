@@ -1,0 +1,222 @@
+.clientes {
+    background: linear-gradient(145deg, #0b3c5d 0%, #155a8a 100%);
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.clientes-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 50px 40px;
+    width: 100%;
+}
+
+.clientes .section-header {
+    margin-bottom: 28px;
+}
+
+.clientes .section-header h2 {
+    font-size: 2rem;
+}
+
+.clientes .section-header p {
+    font-size: 0.9rem;
+}
+
+.clientes-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.cliente-item {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 10px;
+    padding: 14px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.cliente-item:hover {
+    background: rgba(255,255,255,0.14);
+    transform: translateY(-3px);
+}
+
+.cliente-logo {
+    max-width: 90px;
+    width: 100%;
+    filter: brightness(0) invert(1);
+    opacity: 0.75;
+    transition: opacity 0.3s ease;
+}
+
+.cliente-item:hover .cliente-logo {
+    opacity: 1;
+}
+
+.testimonios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.testimonio-card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 14px;
+    padding: 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.testimonio-card:hover {
+    background: rgba(255,255,255,0.11);
+    transform: translateY(-3px);
+}
+
+.testimonio-stars {
+    font-size: 0.85rem;
+    color: #f5a623;
+    letter-spacing: 2px;
+}
+
+.testimonio-card > p {
+    font-size: 0.83rem;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.6;
+    flex: 1;
+    font-style: italic;
+}
+
+.testimonio-autor {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 10px;
+}
+
+.testimonio-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--azul-claro, #1e88e5), var(--azul-oscuro, #0b3c5d));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: white;
+    flex-shrink: 0;
+    border: 2px solid rgba(255,255,255,0.2);
+}
+
+.testimonio-autor strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: white;
+    line-height: 1.2;
+}
+
+.testimonio-autor span {
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.5);
+}
+
+@media (max-height: 750px) {
+    .clientes-inner {
+        padding: 70px 50px 30px;
+    }
+
+    .clientes .section-header {
+        margin-bottom: 18px;
+    }
+
+    .clientes .section-header h2 {
+        font-size: 1.6rem;
+        margin-bottom: 6px;
+    }
+
+    .clientes .section-header p {
+        font-size: 0.82rem;
+    }
+
+    .clientes-grid {
+        gap: 10px;
+        margin-bottom: 18px;
+    }
+
+    .cliente-item {
+        padding: 10px 8px;
+    }
+
+    .testimonios-grid {
+        gap: 10px;
+    }
+
+    .testimonio-card {
+        padding: 14px 13px;
+        gap: 7px;
+    }
+
+    .testimonio-card > p {
+        font-size: 0.78rem;
+        line-height: 1.5;
+    }
+
+    .testimonio-autor {
+        padding-top: 8px;
+    }
+}
+
+@media (max-height: 620px) {
+    .clientes-inner {
+        padding: 60px 50px 20px;
+    }
+
+    .clientes .section-header h2 {
+        font-size: 1.3rem;
+    }
+
+    .clientes-grid {
+        margin-bottom: 14px;
+    }
+
+    .testimonio-card > p {
+        font-size: 0.74rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .clientes-inner {
+        padding: 90px 25px 40px;
+        overflow-y: auto;
+    }
+
+    .clientes-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-bottom: 22px;
+    }
+
+    .testimonios-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .clientes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

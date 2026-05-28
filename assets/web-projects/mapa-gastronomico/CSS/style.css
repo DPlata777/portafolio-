@@ -1,0 +1,211 @@
+/* === GLOBAL === */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fefefe;
+  color: #333;
+}
+
+/* === NAVBAR === */
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: #fff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.navbar-logo a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff8c00;
+  text-decoration: none;
+}
+
+.navbar-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar-links a:hover {
+  color: #ff8c00;
+}
+
+/* === CONTENEDOR PRINCIPAL === */
+.contenedor-principal {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* === BUSCADOR === */
+.buscador-container {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#buscador {
+  padding: 12px 18px;
+  width: 90%;
+  max-width: 400px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  transition: border-color 0.3s;
+}
+
+#buscador:focus {
+  border-color: #ff8c00;
+  outline: none;
+}
+
+/* === MAPA === */
+.mapa-contenedor {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#map {
+  height: 500px;
+  width: 100%;
+}
+
+/* === FOOTER === */
+.footer {
+  background-color: #f8f8f8;
+  padding: 25px 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin-top: 40px;
+  border-top: 1px solid #ddd;
+}
+
+/* === TOOLTIP DE IMAGEN === */
+.preview-tooltip {
+  position: fixed;
+  pointer-events: auto;
+  z-index: 9999;
+  width: 220px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+.preview-tooltip.visible {
+  opacity: 1;
+}
+
+.preview-tooltip img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  filter: brightness(0.85);
+}
+
+.tooltip-overlay {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.tooltip-overlay span {
+  background-color: rgba(0, 0, 0, 0.65);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+/* === BOTÓN REUTILIZABLE === */
+.btn-principal {
+  background-color: #ff8c00;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+.btn-principal:hover {
+  background-color: #e07000;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 600px) {
+  #buscador {
+    width: 95%;
+  }
+
+  #map {
+    height: 400px;
+  }
+}
+
+.detalle-contenedor {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+.detalle-contenedor h1 {
+  font-size: 28px;
+  color: #ff8c00;
+  margin-bottom: 10px;
+}
+
+.detalle-contenedor h2 {
+  font-size: 22px;
+  color: #333;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.detalle-contenedor p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.detalle-contenedor img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+/* Reutilizamos el botón principal */
+.btn-principal {
+  display: inline-block;
+  background-color: #ff8c00;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+.btn-principal:hover {
+  background-color: #e07000;
+}

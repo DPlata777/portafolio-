@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto · Deavid Plata</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Deavid<span>.</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="skills.html" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="projects.html" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="timeline.html" data-i18n="nav.timeline">Trayectoria</a></li>
+        <li><a href="arcade.html" data-i18n="nav.arcade">Arcade</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-btn">EN</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Cambiar tema"></button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="container">
+      <div data-aos="fade-up">
+        <div class="section-divider"></div>
+        <h1 class="section-title" data-i18n="contact.title">Contacto</h1>
+        <p class="section-subtitle" data-i18n="contact.subtitle">¿Tienes un proyecto en mente? Escríbeme y conversamos.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Métodos de contacto -->
+        <div class="contact-info" data-aos="fade-right">
+          <h3 data-i18n="contact.info.title">Hablemos</h3>
+          <p data-i18n="contact.info.desc">Estoy disponible para nuevos proyectos, colaboraciones y oportunidades.</p>
+
+          <ul class="contact-methods">
+            <li>
+              <div class="contact-method-icon"><i data-lucide="mail"></i></div>
+              <div>
+                <span class="contact-method-label" data-i18n="contact.method.email">Correo</span>
+                <a href="mailto:anderssonpmalagon4343@gmail.com" class="contact-method-value">anderssonpmalagon4343@gmail.com</a>
+              </div>
+            </li>
+            <li>
+              <div class="contact-method-icon"><i data-lucide="message-circle"></i></div>
+              <div>
+                <span class="contact-method-label" data-i18n="contact.method.whatsapp">WhatsApp</span>
+                <a href="https://wa.me/573104812846" target="_blank" rel="noopener" class="contact-method-value">+57 310 481 2846</a>
+              </div>
+            </li>
+            <li>
+              <div class="contact-method-icon"><i data-lucide="linkedin"></i></div>
+              <div>
+                <span class="contact-method-label" data-i18n="contact.method.linkedin">LinkedIn</span>
+                <a href="https://linkedin.com/in/deavid-plata" target="_blank" rel="noopener" class="contact-method-value">linkedin.com/in/deavid-plata</a>
+              </div>
+            </li>
+            <li>
+              <div class="contact-method-icon"><i data-lucide="map-pin"></i></div>
+              <div>
+                <span class="contact-method-label" data-i18n="contact.method.location">Ubicación</span>
+                <span class="contact-method-value" data-i18n="contact.location.value">Medellín, Colombia</span>
+              </div>
+            </li>
+          </ul>
+
+          <h3 data-i18n="contact.social.title" style="margin-top:2rem;">Redes</h3>
+          <div class="social-row">
+            <a href="https://wa.me/573104812846" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+            <a href="mailto:anderssonpmalagon4343@gmail.com" class="social-link" aria-label="Email"><i data-lucide="mail"></i></a>
+            <a href="https://linkedin.com/in/deavid-plata" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Formulario -->
+        <form class="contact-form" id="contact-form" data-aos="fade-left">
+          <h3 data-i18n="contact.form.title" style="margin-bottom:1.5rem;">Envíame un mensaje</h3>
+
+          <div class="form-group">
+            <label for="name" class="form-label" data-i18n="contact.form.name">Nombre</label>
+            <input type="text" id="name" name="name" class="form-input" required
+                   data-i18n-placeholder="contact.form.name.placeholder" placeholder="¿Cómo te llamas?">
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label" data-i18n="contact.form.email">Correo</label>
+            <input type="email" id="email" name="email" class="form-input" required
+                   data-i18n-placeholder="contact.form.email.placeholder" placeholder="tu@correo.com">
+          </div>
+
+          <div class="form-group">
+            <label for="subject" class="form-label" data-i18n="contact.form.subject">Asunto</label>
+            <input type="text" id="subject" name="subject" class="form-input" required
+                   data-i18n-placeholder="contact.form.subject.placeholder" placeholder="¿De qué quieres hablar?">
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label" data-i18n="contact.form.message">Mensaje</label>
+            <textarea id="message" name="message" class="form-textarea" required
+                      data-i18n-placeholder="contact.form.message.placeholder" placeholder="Cuéntame sobre tu proyecto..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="submit-btn" data-i18n="contact.form.submit" style="width:100%;justify-content:center;">
+            Enviar mensaje
+          </button>
+
+          <div class="form-message" id="form-message"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">Deavid<span>.</span></div>
+        <div class="footer-weather" id="weather-widget" data-i18n="footer.weather.loading">Cargando clima...</div>
+        <div class="footer-tagline" data-i18n="footer.tagline">Construido con HTML, CSS y JavaScript</div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="current-year"></span> Deavid Plata · <span data-i18n="footer.rights">Todos los derechos reservados</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- EmailJS para envío real del formulario -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

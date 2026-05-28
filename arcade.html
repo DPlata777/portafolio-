@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arcade · Deavid Plata</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/arcade.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body class="arcade-body">
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Deavid<span>.</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="skills.html" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="projects.html" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="timeline.html" data-i18n="nav.timeline">Trayectoria</a></li>
+        <li><a href="arcade.html" data-i18n="nav.arcade">Arcade</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-btn">EN</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Cambiar tema"></button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="arcade-main">
+    <div class="arcade-stage">
+      <div class="arcade-hud">
+        <div class="hud-group">
+          <span class="hud-label" data-i18n="arcade.hud.score">Score</span>
+          <span class="hud-value" id="hud-score">0</span>
+        </div>
+        <div class="hud-group">
+          <span class="hud-label" data-i18n="arcade.hud.lives">Vidas</span>
+          <span class="hud-value" id="hud-lives">★ ★ ★</span>
+        </div>
+        <div class="hud-group">
+          <span class="hud-label" data-i18n="arcade.hud.level">Nivel</span>
+          <span class="hud-value" id="hud-level">1</span>
+        </div>
+        <div class="hud-group">
+          <span class="hud-label" data-i18n="arcade.hud.high">Récord</span>
+          <span class="hud-value" id="hud-high">0</span>
+        </div>
+      </div>
+
+      <div class="arcade-canvas-wrap">
+        <canvas id="game-canvas"></canvas>
+
+        <div class="arcade-overlay" id="overlay">
+          <div class="overlay-content">
+            <h2 id="overlay-title" data-i18n="arcade.overlay.ready">¿Listo?</h2>
+            <p id="overlay-text" data-i18n="arcade.overlay.intro">
+              Usa las flechas o WASD para moverte.<br>
+              Come todos los puntos y evita a los fantasmas.<br>
+              Los círculos grandes te dan poder para comerlos.
+            </p>
+            <button class="btn btn-primary" id="overlay-btn" data-i18n="arcade.overlay.start">Empezar</button>
+          </div>
+        </div>
+
+        <div class="arcade-touch" id="touch-controls">
+          <button data-dir="up" aria-label="Arriba">▲</button>
+          <button data-dir="left" aria-label="Izquierda">◀</button>
+          <button data-dir="down" aria-label="Abajo">▼</button>
+          <button data-dir="right" aria-label="Derecha">▶</button>
+        </div>
+      </div>
+
+      <div class="arcade-tip" data-i18n="arcade.tip">
+        Click sobre el juego para capturar el teclado. Usa flechas o WASD.
+      </div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/arcade-game.js"></script>
+</body>
+</html>
